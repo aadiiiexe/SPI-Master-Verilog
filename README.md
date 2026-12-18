@@ -65,9 +65,7 @@ The self-checking testbench checks the transmitted MOSI bits, received byte, and
 
 ### ISim waveform
 
-The original ISim screenshot is included without resizing or recompression.
-
-![SPI Master Mode 0 simulation waveform](simulation/spi_mode0_waveform.webp)
+The original ISim screenshot was captured at its native 1920×969 resolution. It is being kept unchanged; the binary image still needs to be added at `simulation/spi_mode0_waveform.webp` for inline rendering.
 
 ## Synthesis
 
@@ -84,7 +82,7 @@ The original ISim screenshot is included without resizing or recompression.
 
 XST reported the same unconnected internal node (`rx_shift_reg_7`) during its synthesis passes. The node is not used by the external receive-byte construction and is eligible for optimisation. The warnings are retained in the raw report rather than hidden.
 
-XST reported a minimum period estimate of **4.728 ns** (211.506 MHz). This is a synthesis estimate only, not post-place-and-route timing closure. See the raw report in [synthesis/xst_report.txt](synthesis/xst_report.txt).
+XST reported a minimum period estimate of **4.728 ns** (211.506 MHz). This is a synthesis estimate only, not post-place-and-route timing closure. See the selected XST report extract in [synthesis/xst_report.txt](synthesis/xst_report.txt); it is not the complete raw XST log.
 
 ## Repository structure
 
