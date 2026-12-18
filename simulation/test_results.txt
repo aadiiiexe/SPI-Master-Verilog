@@ -1,0 +1,26 @@
+SPI MASTER — SIMULATION RESULTS
+Tool: Xilinx ISE 14.7 ISim
+Mode: SPI Mode 0 (CPOL=0, CPHA=0)
+FPGA clock: 25 MHz
+SPI clock: 500 kHz
+Data width: 8 bits, MSB first
+
+Test transaction:
+  Master TX byte: 0xA5 (10100101)
+  Simulated slave response: 0x3C (00111100)
+
+Checks:
+  - MOSI bit sequence checked on rising SCLK edges
+  - RX byte checked against slave response
+  - Eight transmitted bits checked
+  - Final CS, BUSY and SCLK states checked
+  - DONE pulse deassertion checked
+
+Observed ISim console result:
+  RX PASS: Expected=3c, Received=3c
+  ALL TESTS PASSED
+
+Error count: 0
+Simulation stopped at: 16,301 ns
+
+The original waveform screenshot is included as spi_mode0_waveform.webp.
