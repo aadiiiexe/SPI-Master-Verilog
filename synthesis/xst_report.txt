@@ -1,3 +1,5 @@
+NOTE: This is a selected XST report extract, not the complete raw XST log. Key synthesis, utilization, warning and timing summary sections are included below.
+
 Release 14.7 - xst P.20131013 (lin64)
 Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 --> 
